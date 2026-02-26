@@ -1,4 +1,4 @@
-# TEMA 1 – VAR 2 | Arcade Machine
+# Spaceship Editor and Arcade Machine
 
 **Autor:** DIEACONU ROBERT CRISTIAN  
 **Materie:** Elemente de Grafică pe Calculator (EGC)
